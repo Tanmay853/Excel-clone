@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* .children
+    {
+        background-color: lightcoral;
+        width: 100px;
+        height: 100px;
+        border: 1px solid gray;
+    } */
+
+    .children1
+    {
+        width:30%;
+        background-color: aqua;
+
+    }
+    .children2
+    {
+        width:20%;
+        background-color:blueviolet;
+
+    }
+    .parent
+    {
+        outline: 1px solid blue;
+        display: flex;
+
+        /*horizontal alignment*/
+        justify-content: flex-start;
+
+        height:300px;
+
+        /*vertical alignment*/
+        /* align-items: ; */
+    }
+</style>
+<style>
+    .col
+    {
+        height:2rem;
+        width:10rem;
+        border: 1px solid black;
+    }
+    .row1
+    {
+        border:5px solid green;
+        display: flex;
+    }
+    .row2
+    {
+        border:5px solid yellow;
+        display: flex;
+    }
+</style>
+<!--
+    1. block level elements always take parent's full width -> next element will always start from new line
+    2. parent wraps all the children -> use display:flex;
+    3. align children horizontally: justify content
+
+    default behavior of div -> height is equal to that of the children unless we give the height
+
+-->
+<body>
+    <div class="parent">
+        <div class="children1">1</div>
+        <div class="children2">2</div>
+        <div class="children3">3</div>
+        
+    </div> 
+
+    <div class="grid">
+        <div class="row1">
+            <div class="col">cell</div>
+            <div class="col">cell</div>
+            <div class="col">cell</div></div>
+        <div class="row2">
+            <div class="col">cell</div>
+            <div class="col">cell</div>
+            <div class="col">cell</div>
+        </div>
+    </div>
+</body>
+</html>
